@@ -34,7 +34,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("Stacking Regressor with Hyperparameter Tuning")
+st.title("Stacking Regressor")
 
 uploaded_file = st.file_uploader(
     "Upload CSV File",
